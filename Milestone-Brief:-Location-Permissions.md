@@ -1,3 +1,5 @@
+_See [Location Permissions Milestone #16](https://github.com/revelry-foundation/nightingale/milestone/16)_
+
 ## Resources
 
 Here's a [very detailed article from the Nielsen group](https://www.nngroup.com/articles/permission-requests/) re: UX / design considerations for permission requests. Please read it for full context if this is a new concept.
