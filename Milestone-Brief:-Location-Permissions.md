@@ -1,5 +1,11 @@
 _See [Location Permissions Milestone #16](https://github.com/revelry-foundation/nightingale/milestone/16)_
 
+## Problem Statement
+
+Our current Proof of Concept mobile app requests location permissions immediately upon launching the app, even with the recent onboarding flow work completed as part of [#58](https://github.com/revelry-foundation/nightingale/issues/58).
+
+This is a poor user experience and will likely result in app abandonment at a high frequency.
+
 ## Resources
 
 Here's a [very detailed article from the Nielsen group](https://www.nngroup.com/articles/permission-requests/) re: UX / design considerations for permission requests. Please read it for full context if this is a new concept.
